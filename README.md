@@ -1,4 +1,5 @@
 # Taller 9 (Laboratorio)
+## Integrantres: Anthony Vega, Darla Armijos
 ## Construcción de programas usando arreglos unidimensionales
 
 Revisar los ejercicios propuestos en el proyecto de Netbeans denominado: **EjerciciosT9**
